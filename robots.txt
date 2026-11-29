@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kishanbali.github.io/KEMP-EYE-30-Day-Sleep-Reset/sitemap.xml
